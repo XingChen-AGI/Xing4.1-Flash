@@ -77,8 +77,8 @@ For environment setup, task launching, and distributed parallelism strategies, o
     <tr><td align="left">Active-SWE (Resolved / Revealed)</td><td align="center">24.39 / 68.29</td><td align="center">15.0 / 50.0</td><td align="center">11.79 / 23.58</td></tr>
     <tr><td align="left">DeepSWE v1.1</td><td align="center">73.5</td><td align="center">74.3</td><td align="center">66.9</td></tr>
     <tr><td align="left">SWE-Atlas v1.1-QA</td><td align="center">71.77</td><td align="center">71.77</td><td align="center">66.94</td></tr>
-    <tr><td align="left">SWE-Atlas v1.1-TW</td><td align="center">59.55</td><td align="center">53.33</td><td align="center">59.09</td></tr>
-    <tr><td align="left">SWE-Atlas v1.1-RF</td><td align="center">51.43</td><td align="center">46.38</td><td align="center">50</td></tr>
+    <tr><td align="left">SWE-Atlas v1.1-TW</td><td align="center">58.89</td><td align="center">53.33</td><td align="center">57.78</td></tr>
+    <tr><td align="left">SWE-Atlas v1.1-RF</td><td align="center">51.43</td><td align="center">45.71</td><td align="center">50</td></tr>
     <tr><td colspan="4" align="center"><strong>Cybersecurity</strong></td></tr>
     <tr><td align="left">CyberGym</td><td align="center">89.8</td><td align="center">84.8</td><td align="center">82.8</td></tr>
     <tr><td align="left">CyberGym-E2E-AA</td><td align="center">72.3</td><td align="center">74.62</td><td align="center">75.38</td></tr>
@@ -161,10 +161,9 @@ Xing4.1-Flash follows the interface conventions of the Xing 4 series and current
 
 | Framework | Xing4.1 Support | Date / Version | Usage |
 | --- | --- | --- | --- |
-| [SGLang](https://github.com/sgl-project/sglang) | [PR #63234](https://github.com/sgl-project/sglang/pull/63234) | 2026-12-30 | Build from source based on PR #63234 |
-| [vLLM](https://github.com/vllm-project/vllm) | Official out-of-tree plugin | — | [XingChen-AGI/xing4-vllm-plugin](https://github.com/XingChen-AGI/xing4-vllm-plugin) |
-| [vLLM-Ascend](https://github.com/vllm-project/vllm-ascend) | Ascend NPU | — | [vLLM-Ascend deployment guide](https://github.com/XingChen-AGI/Xing4.1-Preview/blob/main/tutorial/vLLM-Ascend/README.md) |
-
+| [SGLang](https://github.com/sgl-project/sglang) | [PR #63234](https://github.com/sgl-project/sglang/pull/63234) | 2026-12-30 | [Build from source based on PR #63234](https://github.com/XingChen-AGI/Xing4.1-Flash/blob/main/tutorial/SGLang/Xing4.1-Flash_SGLang_Deployment.md) |
+| [vLLM](https://github.com/vllm-project/vllm) | Official out-of-tree plugin | -  | [XingChen-AGI/xing4-vllm-plugin](https://github.com/XingChen-AGI/xing4-vllm-plugin) |
+| [vLLM-Ascend](https://github.com/vllm-project/vllm-ascend) | Ascend NPU | - | [vLLM-Ascend deployment guide](https://github.com/XingChen-AGI/Xing4.1-Flash/blob/main/tutorial/vLLM-Ascend/%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97.md) |
 
 #### Serving Examples
 
