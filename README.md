@@ -9,8 +9,7 @@
 > - **8,192 Ascend 910C chips + MindSpore training framework**
 > - **285B total parameters / 17B activated parameters per token, built for agentic coding and long-horizon complex agent tasks, with native 1M context.**
 
-<p align="center"><a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash">Huggingface</a> ·<a href="https://www.teleai.com.cn/">TeleAI Open Platform</a> · <a href="https://huggingface.co/papers/2611.22115">Technical Report</a></p>
-
+<p align="center"><a href="https://github.com/XingChen-AGI/Xing4.1-Flash">GitHub</a> · <a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash">Huggingface</a> · <a href="https://modelscope.cn/models/XingChen-AGI/Xing4.1-Flash">modelscope</a> · <a href="https://modelers.cn/models/XingChen-AGI/Xing4.1-Flash">modelers</a> · <a href="https://www.teleai.com.cn/">TeleAI Open Platform</a> · <a href="https://huggingface.co/papers/2611.22115">Technical Report</a></p>
 ---
 
 **Xing4.1-Flash** is developed by China Telecom Artificial Intelligence Technology Co., Ltd. It is an upgraded iteration of the Xing 4 series for agentic and coding scenarios. The model adopts a Sparse Mixture-of-Experts (MoE) architecture and combines Multi-head Latent Attention (MLA), DeepSeek Sparse Attention (DSA), and IndexShare and other efficient attention techniques, with a focus on complex task handling, agentic execution, and coding capabilities. Key features:
@@ -163,7 +162,7 @@ Xing4.1-Flash follows the interface conventions of the Xing 4 series and current
 | --- | --- | --- | --- |
 | [SGLang](https://github.com/sgl-project/sglang) | [PR #63234](https://github.com/sgl-project/sglang/pull/63234) | 2026-12-30 | [Build from source based on PR #63234](https://github.com/XingChen-AGI/Xing4.1-Flash/blob/main/tutorial/SGLang/Xing4.1-Flash_SGLang_Deployment.md) |
 | [vLLM](https://github.com/vllm-project/vllm) | Official out-of-tree plugin | -  | [XingChen-AGI/xing4-vllm-plugin](https://github.com/XingChen-AGI/xing4-vllm-plugin) |
-| [vLLM-Ascend](https://github.com/vllm-project/vllm-ascend) | Ascend NPU | - | [vLLM-Ascend deployment guide](https://github.com/XingChen-AGI/Xing4.1-Flash/blob/main/tutorial/vLLM-Ascend/%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97.md) |
+| [vLLM-Ascend](https://github.com/vllm-project/vllm-ascend) | Ascend NPU | 2026-12-31 | [vLLM-Ascend deployment guide](https://github.com/XingChen-AGI/Xing4.1-Flash/blob/main/tutorial/vLLM-Ascend/%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97.md) |
 
 #### Serving Examples
 
