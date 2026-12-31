@@ -9,8 +9,7 @@
 > - **8192 张昇腾（Ascend）910C 芯片 + 国产训练框架 MindSpore**
 > - **总参数 285B、单次激活 17B 的 MoE 模型，专为智能体编程与长程复杂 Agent 任务打造，原生 1M 上下文。**
 
-<p align="center"><a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash">Huggingface</a> · <a href="https://www.teleai.com.cn/">天翼 AI 开放平台</a> · <a href="https://huggingface.co/papers/2611.22115">技术报告</a></p>
-
+<p align="center"><a href="https://github.com/XingChen-AGI/Xing4.1-Flash">GitHub</a> · <a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash">Huggingface</a> · <a href="https://modelscope.cn/models/XingChen-AGI/Xing4.1-Flash">modelscope</a> · <a href="https://modelers.cn/models/XingChen-AGI/Xing4.1-Flash">modelers</a> · <a href="https://www.teleai.com.cn/">天翼 AI 开放平台</a> · <a href="https://huggingface.co/papers/2611.22115">技术报告</a></p>
 ---
 
 星辰语义大模型 **Xing4.1-Flash** 由中电信人工智能科技有限公司研发，是 Xing 4 系列面向智能体与编程场景的迭代升级版本。模型采用稀疏混合专家（MoE）架构，融合 Multi-head Latent Attention（MLA）、DeepSeek Sparse Attention（DSA）与 IndexShare 等高效注意力技术，重点提升复杂任务处理、智能体执行与编程能力。其特点如下：
@@ -164,7 +163,7 @@ Xing4.1-Flash 沿用 Xing 4 系列的接口约定，目前已支持以下推理�
 | --- | --- | --- | --- |
 | [SGLang](https://github.com/sgl-project/sglang) | [PR #63234](https://github.com/sgl-project/sglang/pull/63234) | 2026-12-30 | [基于 PR #63234 源码编译安装](https://github.com/XingChen-AGI/Xing4.1-Flash/blob/main/tutorial/SGLang/Xing4.1-Flash_SGLang_Deployment.md) |
 | [vLLM](https://github.com/vllm-project/vllm) | 官方 out-of-tree 插件 | — | [XingChen-AGI/xing4-vllm-plugin](https://github.com/XingChen-AGI/xing4-vllm-plugin) |
-| [vLLM-Ascend](https://github.com/vllm-project/vllm-ascend) | 昇腾 NPU | — | [vLLM-Ascend 部署文档](https://github.com/XingChen-AGI/Xing4.1-Flash/blob/main/tutorial/vLLM-Ascend/%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97.md) |
+| [vLLM-Ascend](https://github.com/vllm-project/vllm-ascend) | 昇腾 NPU | 2026-12-31 | [vLLM-Ascend 部署文档](https://github.com/XingChen-AGI/Xing4.1-Flash/blob/main/tutorial/vLLM-Ascend/%E9%83%A8%E7%BD%B2%E6%8C%87%E5%8D%97.md) |
 
 
 #### 服务启动实例
