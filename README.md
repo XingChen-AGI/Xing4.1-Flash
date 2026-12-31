@@ -9,7 +9,7 @@
 > - **8,192 Ascend 910C chips + MindSpore training framework**
 > - **285B total parameters / 17B activated parameters per token, built for agentic coding and long-horizon complex agent tasks, with native 1M context.**
 
-<p align="center"><a href="https://github.com/XingChen-AGI/Xing4.1-Flash">GitHub</a> · <a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash">Huggingface</a> · <a href="https://modelscope.cn/models/XingChen-AGI/Xing4.1-Flash">modelscope</a> · <a href="https://modelers.cn/models/XingChen-AGI/Xing4.1-Flash">modelers</a> · <a href="https://www.teleai.com.cn/">TeleAI Open Platform</a> · <a href="https://huggingface.co/papers/2611.22115">Technical Report</a></p>
+<p align="center"><a href="https://github.com/XingChen-AGI/Xing4.1-Flash">GitHub</a> · <a href="https://huggingface.co/XingChen-AGI/Xing4.1-Flash">Hugging Face</a> · <a href="https://modelscope.cn/models/XingChen-AGI/Xing4.1-Flash">ModelScope</a> · <a href="https://modelers.cn/models/XingChen-AGI/Xing4.1-Flash">Modelers</a> · <a href="https://www.teleai.com.cn/">TeleAI Open Platform</a> · <a href="https://huggingface.co/papers/2611.22115">Technical Report</a></p>
 ---
 
 **Xing4.1-Flash** is developed by China Telecom Artificial Intelligence Technology Co., Ltd. It is an upgraded iteration of the Xing 4 series for agentic and coding scenarios. The model adopts a Sparse Mixture-of-Experts (MoE) architecture and combines Multi-head Latent Attention (MLA), DeepSeek Sparse Attention (DSA), and IndexShare and other efficient attention techniques, with a focus on complex task handling, agentic execution, and coding capabilities. Key features:
